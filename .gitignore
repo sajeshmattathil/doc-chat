@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+data/
+server/data/
+server/dist/
+web/.next/
+web/next-env.d.ts
+*.log
+.DS_Store
+.model-cache/
